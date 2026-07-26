@@ -8,7 +8,7 @@ This project is created using HTML and CSS. It demonstrates the use of viewport 
 
 - index.html
 - style.css
-- wall.jpg
+- nature.webp
 
 ## Features
 
